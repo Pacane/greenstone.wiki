@@ -8,6 +8,10 @@ As of the current principal maintainer of Redstone, I find it difficult to reaso
 
 I believe that using code generation will make the coder easier to maintain, easier to debug, and even faster.
 
+I am since a long time a user of Redstone, and I really enjoy the syntax and its usage philosophy. My goal is to make a new version of Redstone, or a project similar to it, but easier to maintain. To do so, I will try to create something as close as possible to the original APIs, however, if changing the APIs make it easier to reason about/maintain, I will strongly consider doing so.
+
+Here's a list of the things I thought should be in this new version, with a small explanation of how I think it should work.
+
 ## Features
 
 - Generate Routing Based on annotations
