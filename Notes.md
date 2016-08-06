@@ -1,4 +1,14 @@
-# Features:
+# Greenstone
+
+## Overview
+Greenstone is currently a prototype/proof of concept for a future version of [Redstone.dart](http://redstonedart.org/) or for a completely different project, if the vision doesn't fit the expectations of the current user base.
+
+## Motivations
+As of the current principal maintainer of Redstone, I find it difficult to reason about the code and it is also very hard to modify existing code because of the strong usage of Mirrors (reflection). This makes it very hard to find out why things that should happen don't happen (or vice versa). 
+
+I believe that using code generation will make the coder easier to maintain, easier to debug, and even faster.
+
+## Features
 
 - Generate Routing Based on annotations
 - Support annotations on classes and functions
