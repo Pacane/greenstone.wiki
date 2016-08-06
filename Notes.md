@@ -2,7 +2,7 @@
 
 - Generate Routing Based on annotations
 - Support annotations on classes and functions
-- Handler functions should have their parameters type as domain types (not JSON or Map)
+- Handler functions should have their parameters type as domain types
 - Handler functions should have their parameters injected, deserialized
 - Handler functions should have access to the request object
 - Support interceptors/call chain
@@ -12,6 +12,23 @@
 
 Should take into account:
 
-- parameters deserialization
-- call chain built for each handler, with the matching interceptors added to the chain
+- parameters deserialization (see deserialization)
+- call chain built for each handler, with the matching interceptors added to the chain (see call chain)
 - delegate to groups/functions annotated with the matching annotations
+
+## Deserialization
+
+Functions and classes annotated to be handlers/handlers groups should be passed deserialized values as their parameters. This should support:
+
+- Basic types (num, String, etc)
+- dynamic
+- Object
+- throw error when function is a parameter (or handle it, if so, how?)
+- List
+- Map
+- Complex objects with a deserialization function (or a `Decoder`)
+
+## Call chain
+
+- An interceptor should be able to inspect and manipulate the Request as well as the Response during the request
+- An interceptor should be able to prevent further interceptors/handlers to run (via an abort mechanism)
