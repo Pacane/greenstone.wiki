@@ -1,16 +1,16 @@
-Features:
+# Features:
 
 - Generate Routing Based on annotations
 - Support annotations on classes and functions
 - Handler functions should have their parameters type as domain types (not JSON or Map)
 - Handler functions should have their parameters injected, deserialized
 - Handler functions should have access to the request object
-- Support interceptor/interceptor chain
+- Support interceptors/call chain
 - Support plugin system
 
-Routing:
+## Routing:
 
 Should take into account:
 
 - parameters deserialization
-- interceptor chains built on each route that match
+- call chain built for each handler, with the matching interceptors added to the chain
