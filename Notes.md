@@ -14,3 +14,4 @@ Should take into account:
 
 - parameters deserialization
 - call chain built for each handler, with the matching interceptors added to the chain
+- delegate to groups/functions annotated with the matching annotations
